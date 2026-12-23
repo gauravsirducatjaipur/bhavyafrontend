@@ -28,8 +28,8 @@ const Login = () => {
 
         // Save user details if required
         localStorage.setItem("user", JSON.stringify(response.data.user));
-        // navigate("/");
-        
+        navigate("/products");
+
       }
       else {
         toast.error(response.data.message);

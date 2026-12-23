@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 // import productData from '../assets/data.json'
 import axios from 'axios'
+import { Link } from 'react-router-dom'
 
 function Products() {
   const [productData, setproductData] = useState([])
@@ -36,7 +37,7 @@ function Products() {
                   <div className="card-body">
                     <h5 className="card-title">{e.title}</h5>
                     <p className="card-text">{e.description}</p>
-                    <a href="#" className="btn btn-sm btn-dark px-5 d-block">Show Detail</a>
+                    <Link to={`/product/${e.id}`} className="btn btn-sm btn-dark px-5 d-block">Show Detail</Link>
                   </div>
                 </div>
               )

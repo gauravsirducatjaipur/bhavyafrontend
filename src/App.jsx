@@ -8,6 +8,7 @@ import Contact from './components/Contact'
 import Services from './components/Services'
 import Signup from './components/Signup'
 import Login from './components/Login'
+import ProductDetail from './components/ProductDetail'
 
 function App() {
 
@@ -18,6 +19,7 @@ function App() {
           <Route path='/' element={<Layout />} />
           <Route path='/gallery' element={<Layout><Gallery /></Layout>} />
           <Route path='/products' element={<Layout><Products /></Layout>} />
+          <Route path='/product/:id' element={<Layout><ProductDetail /></Layout>} />
           <Route path='/services' element={<Layout><Services /></Layout>} />
           <Route path='/about' element={<Layout><About /></Layout>} />
           <Route path='/contact' element={<Layout><Contact /></Layout>} />

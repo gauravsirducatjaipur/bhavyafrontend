@@ -257,6 +257,12 @@ const Signup = () => {
                     <button type="submit" className="btn btn-secondary btn-md">Create Account</button>
                   </div>
                 </form>
+
+                <div className="text-center mt-3">
+                  <span>Have an account? </span>
+                  <a href="/login">LOG IN</a>
+                </div>
+
               </div>
             </div>
           </div>
